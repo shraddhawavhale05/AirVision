@@ -54,3 +54,7 @@ AirVision provides insights into air quality patterns and pollution levels acros
 
 ## Author
 Data Analysis Project – AirVision
+
+## Tableau Public Dashboard
+
+[View AirVision AQI Analysis Dashboard](https://public.tableau.com/views/AirVision-AirQualityDataVisualization/Airvision_AQIAnalysisDashboard)
